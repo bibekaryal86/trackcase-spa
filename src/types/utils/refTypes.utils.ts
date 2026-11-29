@@ -1,14 +1,8 @@
 import React from 'react'
 
-import { TableData, TableHeaderData } from '@app/types/app.data.types.ts'
-import { getString } from '@app/utils/app.utils.ts'
-import {
-  ACTION_TYPES,
-  COMPONENT_STATUS_NAME,
-  ID_DEFAULT,
-  REF_TYPES_REGISTRY,
-  RefTypesRegistry,
-} from '@constants/index.ts'
+import { TableData, TableHeaderData } from '@app/types/app.data.types'
+import { getString } from '@app/utils/app.utils'
+import { ACTION_TYPES, COMPONENT_STATUS_NAME, ID_DEFAULT, REF_TYPES_REGISTRY, RefTypesRegistry } from '@constants/index'
 import {
   ComponentStatusSchema,
   DefaultRefTypeFormData,
@@ -16,8 +10,8 @@ import {
   RefTypeLessStatusSchema,
   RefTypeSchema,
   RefTypesRequestMetadataState,
-} from '@ref_types/types/refTypes.data.types.ts'
-import { checkUserHasPermission, isSuperuser } from '@users/utils/users.utils.ts'
+} from '@ref_types/types/refTypes.data.types'
+import { checkUserHasPermission, isSuperuser } from '@users/utils/users.utils'
 
 export const refTypesDispatch = ({
   type = '',

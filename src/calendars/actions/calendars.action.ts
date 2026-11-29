@@ -1,9 +1,9 @@
 import React from 'react'
 
-import { GlobalDispatch, GlobalState } from '@app/store/redux.ts'
-import { getEndpoint, getErrMsg } from '@app/utils/app.utils.ts'
-import { Async, FetchOptions, FetchRequestMetadata } from '@app/utils/fetch.utils.ts'
-import { calendarDispatch, checkCorrectCalendarTypes } from '@calendars//utils/calendars.utils.ts'
+import { GlobalDispatch, GlobalState } from '@app/store/redux'
+import { getEndpoint, getErrMsg } from '@app/utils/app.utils'
+import { Async, FetchOptions, FetchRequestMetadata } from '@app/utils/fetch.utils'
+import { calendarDispatch, checkCorrectCalendarTypes } from '@calendars//utils/calendars.utils'
 import {
   CALENDARS_COMPLETE,
   CALENDARS_READ_FAILURE,
@@ -15,7 +15,7 @@ import {
   TASK_CALENDARS_COMPLETE,
   TASK_CALENDARS_READ_FAILURE,
   TASK_CALENDARS_READ_REQUEST,
-} from '@calendars/types/calendars.action.types.ts'
+} from '@calendars/types/calendars.action.types'
 import {
   CalendarResponse,
   HearingCalendarBase,
@@ -24,7 +24,7 @@ import {
   TaskCalendarBase,
   TaskCalendarResponse,
   TaskCalendarSchema,
-} from '@calendars/types/calendars.data.types.ts'
+} from '@calendars/types/calendars.data.types'
 import {
   ACTION_SUCCESS,
   ACTION_TYPES,
@@ -35,7 +35,7 @@ import {
   SOMETHING_WENT_WRONG,
   TYPE_IS_INCORRECT,
   TYPE_IS_MISSING,
-} from '@constants/index.ts'
+} from '@constants/index'
 
 export const calendarsAction = ({
   type,

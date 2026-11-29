@@ -3,8 +3,8 @@ import Box from '@mui/material/Box'
 import Grid from '@mui/material/Grid'
 import React, { useState } from 'react'
 
-import { convertToTitleCase } from '@app/utils/app.utils.ts'
-import { USER_ADMIN_REGISTRY } from '@constants/index.ts'
+import { convertToTitleCase } from '@app/utils/app.utils'
+import { USER_ADMIN_REGISTRY } from '@constants/index'
 
 import UserAdminAppPermissions from './UserAdminAppPermissions.tsx'
 import UserAdminAppRoles from './UserAdminAppRoles.tsx'

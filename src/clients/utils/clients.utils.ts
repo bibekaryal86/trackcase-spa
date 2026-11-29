@@ -1,12 +1,12 @@
-import { getNumber, validateAddress, validateEmailAddress, validatePhoneNumber } from '@app/utils/app.utils.ts'
-import { FetchRequestMetadata } from '@app/utils/fetch.utils.ts'
+import { getNumber, validateAddress, validateEmailAddress, validatePhoneNumber } from '@app/utils/app.utils'
+import { FetchRequestMetadata } from '@app/utils/fetch.utils'
 import {
   ClientFormData,
   ClientFormErrorData,
   ClientSchema,
   DefaultClientFormErrorData,
-} from '@clients/types/clients.data.types.ts'
-import { ID_DEFAULT } from '@constants/index.ts'
+} from '@clients/types/clients.data.types'
+import { ID_DEFAULT } from '@constants/index'
 
 export const isAreTwoClientsSame = (one: ClientFormData | ClientSchema, two: ClientFormData | ClientSchema) =>
   one &&

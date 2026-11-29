@@ -1,10 +1,10 @@
 import React from 'react'
 
-import { GlobalDispatch } from '@app/store/redux.ts'
-import { USER_LOGOUT } from '@app/types/app.action.types.ts'
-import { getEndpoint, getErrMsg, isGetDarkMode } from '@app/utils/app.utils.ts'
-import { Async, FetchOptions, FetchRequestMetadata, FetchResponse } from '@app/utils/fetch.utils.ts'
-import { LocalStorage, SessionStorage } from '@app/utils/storage.utils.ts'
+import { GlobalDispatch } from '@app/store/redux'
+import { USER_LOGOUT } from '@app/types/app.action.types'
+import { getEndpoint, getErrMsg, isGetDarkMode } from '@app/utils/app.utils'
+import { Async, FetchOptions, FetchRequestMetadata, FetchResponse } from '@app/utils/fetch.utils'
+import { LocalStorage, SessionStorage } from '@app/utils/storage.utils'
 import {
   ACTION_TYPES,
   ActionTypes,
@@ -12,14 +12,14 @@ import {
   ID_DEFAULT,
   IS_DARK_MODE,
   SOMETHING_WENT_WRONG,
-} from '@constants/index.ts'
+} from '@constants/index'
 import {
   APP_PERMISSIONS_COMPLETE,
   APP_ROLES_COMPLETE,
   APP_ROLES_PERMISSIONS_COMPLETE,
   APP_USERS_COMPLETE,
   APP_USERS_ROLES_COMPLETE,
-} from '@users//types/users.action.types.ts'
+} from '@users//types/users.action.types'
 import {
   AppPermissionResponse,
   AppPermissionSchema,
@@ -35,8 +35,8 @@ import {
   AppUserRoleSchema,
   DefaultAppUserLoginResponse,
   DefaultAppUserResponse,
-} from '@users/types/users.data.types.ts'
-import { userAdminDispatch } from '@users/utils/users.utils.ts'
+} from '@users/types/users.data.types'
+import { userAdminDispatch } from '@users/utils/users.utils'
 
 export const signup = async (username: string, password: string, fullName: string): Promise<AppUserResponse> => {
   try {

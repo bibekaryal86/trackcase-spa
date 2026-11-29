@@ -9,7 +9,7 @@ import {
   handleFormChange,
   handleFormDateChange,
   refTypesListForSelect,
-} from '@app/components/CommonComponents.tsx'
+} from '@app/components/CommonComponents'
 import {
   FormCommentsField,
   FormDatePickerField,
@@ -17,18 +17,18 @@ import {
   FormSelectStatusField,
   FormTextField,
   GridFormWrapper,
-} from '@app/components/FormFields.tsx'
-import { CourtCaseFormData, CourtCaseSchema } from '@cases/types/courtCases.data.types.ts'
-import { ClientSchema } from '@clients/types/clients.data.types.ts'
-import { USE_MEDIA_QUERY_INPUT } from '@constants/index.ts'
+} from '@app/components/FormFields'
+import { CourtCaseFormData, CourtCaseSchema } from '@cases/types/courtCases.data.types'
+import { ClientSchema } from '@clients/types/clients.data.types'
+import { USE_MEDIA_QUERY_INPUT } from '@constants/index'
 import {
   FilingFormData,
   FilingFormErrorData,
   FilingRfeFormData,
   FilingRfeFormErrorData,
   FilingSchema,
-} from '@filings/types/filings.data.types.ts'
-import { ComponentStatusSchema, FilingTypeSchema } from '@ref_types/types/refTypes.data.types.ts'
+} from '@filings/types/filings.data.types'
+import { ComponentStatusSchema, FilingTypeSchema } from '@ref_types/types/refTypes.data.types'
 
 interface FilingFormProps {
   formData: FilingFormData

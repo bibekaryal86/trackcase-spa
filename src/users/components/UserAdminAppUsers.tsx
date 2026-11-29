@@ -14,17 +14,17 @@ import {
   tableActionButtonsComponent,
   tableAddButtonComponent,
   updateModalComponent,
-} from '@app/components/CommonComponents.tsx'
-import { FormSelectField, FormTextField } from '@app/components/FormFields.tsx'
-import Table from '@app/components/Table.tsx'
-import { GlobalState, useGlobalDispatch } from '@app/store/redux.ts'
-import { useModal } from '@app/utils/app.hooks.ts'
-import { getNumber } from '@app/utils/app.utils.ts'
-import { FetchRequestMetadata } from '@app/utils/fetch.utils.ts'
-import { ACTION_TYPES, ActionTypes, COMPONENT_STATUS_NAME, USER_ADMIN_REGISTRY } from '@constants/index.ts'
-import { getRefTypes } from '@ref_types/actions/refTypes.action.ts'
-import { RefTypesState } from '@ref_types/types/refTypes.data.types.ts'
-import { appUsersAdmin, getAppUsers } from '@users/action/users.action.ts'
+} from '@app/components/CommonComponents'
+import { FormSelectField, FormTextField } from '@app/components/FormFields'
+import Table from '@app/components/Table'
+import { GlobalState, useGlobalDispatch } from '@app/store/redux'
+import { useModal } from '@app/utils/app.hooks'
+import { getNumber } from '@app/utils/app.utils'
+import { FetchRequestMetadata } from '@app/utils/fetch.utils'
+import { ACTION_TYPES, ActionTypes, COMPONENT_STATUS_NAME, USER_ADMIN_REGISTRY } from '@constants/index'
+import { getRefTypes } from '@ref_types/actions/refTypes.action'
+import { RefTypesState } from '@ref_types/types/refTypes.data.types'
+import { appUsersAdmin, getAppUsers } from '@users/action/users.action'
 import {
   AppUserFormData,
   AppUserRequest,
@@ -32,8 +32,8 @@ import {
   AppUserSchema,
   DefaultAppUserFormData,
   DefaultAppUserFormErrorData,
-} from '@users/types/users.data.types.ts'
-import { appUsersTableData, appUsersTableHeader, validateAppUser } from '@users/utils/users.utils.ts'
+} from '@users/types/users.data.types'
+import { appUsersTableData, appUsersTableHeader, validateAppUser } from '@users/utils/users.utils'
 
 const mapStateToProps = ({ refTypes }: GlobalState) => {
   return {

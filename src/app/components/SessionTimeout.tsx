@@ -2,9 +2,9 @@ import { Fragment, useCallback, useEffect, useMemo, useRef } from 'react'
 import { connect } from 'react-redux'
 import { useNavigate } from 'react-router-dom'
 
-import { LocalStorage, SessionStorage } from '@app/utils/storage.utils.ts'
-import { INVALID_SESSION } from '@constants/index.ts'
-import { logout } from '@users/action/users.action.ts'
+import { LocalStorage, SessionStorage } from '@app/utils/storage.utils'
+import { INVALID_SESSION } from '@constants/index'
+import { logout } from '@users/action/users.action'
 
 interface SessionTimeoutProps {
   logout: () => void

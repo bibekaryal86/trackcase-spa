@@ -10,27 +10,27 @@ import {
   handleFormDateChange,
   hearingCalendarListForSelect,
   refTypesListForSelect,
-} from '@app/components/CommonComponents.tsx'
+} from '@app/components/CommonComponents'
 import {
   FormCommentsField,
   FormDatePickerField,
   FormSelectField,
   FormSelectStatusField,
   GridFormWrapper,
-} from '@app/components/FormFields.tsx'
-import { getNumber } from '@app/utils/app.utils.ts'
+} from '@app/components/FormFields'
+import { getNumber } from '@app/utils/app.utils'
 import {
   HearingCalendarFormData,
   HearingCalendarFormErrorData,
   HearingCalendarSchema,
   TaskCalendarFormData,
   TaskCalendarFormErrorData,
-} from '@calendars//types/calendars.data.types.ts'
-import { CourtCaseFormData, CourtCaseSchema } from '@cases/types/courtCases.data.types.ts'
-import { ClientSchema } from '@clients/types/clients.data.types.ts'
-import { USE_MEDIA_QUERY_INPUT } from '@constants/index.ts'
-import { FilingSchema } from '@filings/types/filings.data.types.ts'
-import { ComponentStatusSchema, HearingTypeSchema, TaskTypeSchema } from '@ref_types/types/refTypes.data.types.ts'
+} from '@calendars//types/calendars.data.types'
+import { CourtCaseFormData, CourtCaseSchema } from '@cases/types/courtCases.data.types'
+import { ClientSchema } from '@clients/types/clients.data.types'
+import { USE_MEDIA_QUERY_INPUT } from '@constants/index'
+import { FilingSchema } from '@filings/types/filings.data.types'
+import { ComponentStatusSchema, HearingTypeSchema, TaskTypeSchema } from '@ref_types/types/refTypes.data.types'
 
 interface CalendarFormProps {
   calendarStatusList: ComponentStatusSchema[]

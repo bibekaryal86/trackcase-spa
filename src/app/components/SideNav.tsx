@@ -11,8 +11,8 @@ import Tooltip from '@mui/material/Tooltip'
 import { useCallback, useState } from 'react'
 import { useLocation, useNavigate } from 'react-router-dom'
 
-import { ACTION_TYPES } from '@constants/index.ts'
-import { checkUserHasPermission, isSuperuser } from '@users/utils/users.utils.ts'
+import { ACTION_TYPES } from '@constants/index'
+import { checkUserHasPermission, isSuperuser } from '@users/utils/users.utils'
 
 import { protectedRoutes, refTypesRoutes, userManagementRoutes } from './AppRoutes.tsx'
 

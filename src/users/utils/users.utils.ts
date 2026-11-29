@@ -1,8 +1,8 @@
 import React from 'react'
 
-import { TableData, TableHeaderData } from '@app/types/app.data.types.ts'
-import { convertDateToLocaleString, getNumber, getString } from '@app/utils/app.utils.ts'
-import { SessionStorage } from '@app/utils/storage.utils.ts'
+import { TableData, TableHeaderData } from '@app/types/app.data.types'
+import { convertDateToLocaleString, getNumber, getString } from '@app/utils/app.utils'
+import { SessionStorage } from '@app/utils/storage.utils'
 import {
   ID_DEFAULT,
   LOGIN_SHOW_FORM_TYPE,
@@ -10,7 +10,7 @@ import {
   REF_TYPES_REGISTRY,
   REGEX_LOGIN_INPUT_PATTERN,
   REGEX_LOGIN_PASSWORD_PATTERN,
-} from '@constants/index.ts'
+} from '@constants/index'
 import {
   AppPermissionFormData,
   AppPermissionSchema,
@@ -30,7 +30,7 @@ import {
   DefaultAppRolePermissionFormErrorData,
   DefaultAppUserFormErrorData,
   DefaultAppUserRoleFormErrorData,
-} from '@users/types/users.data.types.ts'
+} from '@users/types/users.data.types'
 
 export const isLoggedIn = (): AppUserSchema | undefined => {
   const token = SessionStorage.getItem('token') as string

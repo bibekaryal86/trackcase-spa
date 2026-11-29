@@ -23,7 +23,7 @@ import {
   TASK_TYPE_DELETE_SUCCESS,
   TASK_TYPE_READ_SUCCESS,
   TASK_TYPE_UPDATE_SUCCESS,
-} from '@ref_types/types/refTypes.action.types.ts'
+} from '@ref_types/types/refTypes.action.types'
 import {
   CaseTypeSchema,
   CollectionMethodSchema,
@@ -33,7 +33,7 @@ import {
   RefTypesAction,
   RefTypesState,
   TaskTypeSchema,
-} from '@ref_types/types/refTypes.data.types.ts'
+} from '@ref_types/types/refTypes.data.types'
 
 const DefaultRefTypesState: RefTypesState = {
   componentStatus: [],

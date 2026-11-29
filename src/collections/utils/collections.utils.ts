@@ -1,5 +1,5 @@
-import { getDayjs, getNumber } from '@app/utils/app.utils.ts'
-import { FetchRequestMetadata } from '@app/utils/fetch.utils.ts'
+import { getDayjs, getNumber } from '@app/utils/app.utils'
+import { FetchRequestMetadata } from '@app/utils/fetch.utils'
 import {
   CaseCollectionFormData,
   CaseCollectionFormErrorData,
@@ -9,8 +9,8 @@ import {
   CashCollectionSchema,
   DefaultCaseCollectionFormErrorData,
   DefaultCashCollectionFormErrorData,
-} from '@collections/types/collections.data.types.ts'
-import { AMOUNT_DEFAULT, COLLECTION_TYPES, ID_DEFAULT } from '@constants/index.ts'
+} from '@collections/types/collections.data.types'
+import { AMOUNT_DEFAULT, COLLECTION_TYPES, ID_DEFAULT } from '@constants/index'
 
 export const getAmountForDisplay = (value: number) => {
   if (value) {

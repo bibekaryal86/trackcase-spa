@@ -4,10 +4,10 @@ import Stack from '@mui/material/Stack'
 import React, { forwardRef, useEffect, useState } from 'react'
 import { connect } from 'react-redux'
 
-import { GlobalState } from '@app/store/redux.ts'
-import { AlertState } from '@app/types/app.data.types.ts'
-import { resetAlert } from '@app/utils/alerts.utils.ts'
-import { INVALID_SESSION } from '@constants/index.ts'
+import { GlobalState } from '@app/store/redux'
+import { AlertState } from '@app/types/app.data.types'
+import { resetAlert } from '@app/utils/alerts.utils'
+import { INVALID_SESSION } from '@constants/index'
 
 interface AlertsProps extends AlertState {
   resetAlert: () => void
