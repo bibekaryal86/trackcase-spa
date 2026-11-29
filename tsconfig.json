@@ -9,8 +9,9 @@
       "esnext"
     ],
     "types": ["node"],
-    "allowJs": true,
+    "allowJs": false,
     "allowImportingTsExtensions": true,
+    "rewriteRelativeImportExtensions": true,
     "allowSyntheticDefaultImports": true,
     "skipLibCheck": true,
     "esModuleInterop": true,

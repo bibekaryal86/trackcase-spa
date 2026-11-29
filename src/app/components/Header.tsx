@@ -10,7 +10,7 @@ import Typography from '@mui/material/Typography'
 import React from 'react'
 import { useNavigate } from 'react-router-dom'
 
-import { isLoggedIn } from '@users/utils/users.utils.ts'
+import { isLoggedIn } from '@users/utils/users.utils'
 
 import Link from './Link.tsx'
 import Switch from './Switch.tsx'

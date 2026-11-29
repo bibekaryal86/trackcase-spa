@@ -1,5 +1,5 @@
-import { getEndpoint } from '@app/utils/app.utils.ts'
-import { Async, FetchOptions } from '@app/utils/fetch.utils.ts'
+import { getEndpoint } from '@app/utils/app.utils'
+import { Async, FetchOptions } from '@app/utils/fetch.utils'
 
 export const testDatabase = () => {
   try {

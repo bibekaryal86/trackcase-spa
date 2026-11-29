@@ -1,8 +1,8 @@
 import React from 'react'
 
-import { GlobalDispatch, GlobalState } from '@app/store/redux.ts'
-import { getEndpoint, getErrMsg } from '@app/utils/app.utils.ts'
-import { Async, FetchOptions, FetchRequestMetadata } from '@app/utils/fetch.utils.ts'
+import { GlobalDispatch, GlobalState } from '@app/store/redux'
+import { getEndpoint, getErrMsg } from '@app/utils/app.utils'
+import { Async, FetchOptions, FetchRequestMetadata } from '@app/utils/fetch.utils'
 import {
   ACTION_SUCCESS,
   ACTION_TYPES,
@@ -10,7 +10,7 @@ import {
   HTTP_METHODS,
   ID_DEFAULT,
   SOMETHING_WENT_WRONG,
-} from '@constants/index.ts'
+} from '@constants/index'
 import {
   FILING_RFES_READ_FAILURE,
   FILING_RFES_READ_REQUEST,
@@ -18,7 +18,7 @@ import {
   FILINGS_READ_FAILURE,
   FILINGS_READ_REQUEST,
   FILINGS_READ_SUCCESS,
-} from '@filings/types/filings.action.types.ts'
+} from '@filings/types/filings.action.types'
 import {
   FilingBase,
   FilingResponse,
@@ -26,8 +26,8 @@ import {
   FilingRfeResponse,
   FilingRfeSchema,
   FilingSchema,
-} from '@filings/types/filings.data.types.ts'
-import { filingDispatch, filingRfeDispatch } from '@filings/utils/filings.utils.ts'
+} from '@filings/types/filings.data.types'
+import { filingDispatch, filingRfeDispatch } from '@filings/utils/filings.utils'
 
 export const filingsAction = ({
   action,

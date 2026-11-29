@@ -1,8 +1,8 @@
 import React from 'react'
 
-import { GlobalDispatch, GlobalState } from '@app/store/redux.ts'
-import { getEndpoint, getErrMsg } from '@app/utils/app.utils.ts'
-import { Async, FetchOptions, FetchRequestMetadata } from '@app/utils/fetch.utils.ts'
+import { GlobalDispatch, GlobalState } from '@app/store/redux'
+import { getEndpoint, getErrMsg } from '@app/utils/app.utils'
+import { Async, FetchOptions, FetchRequestMetadata } from '@app/utils/fetch.utils'
 import {
   CASE_COLLECTIONS_COMPLETE,
   CASE_COLLECTIONS_READ_FAILURE,
@@ -11,7 +11,7 @@ import {
   CASH_COLLECTIONS_COMPLETE,
   CASH_COLLECTIONS_READ_FAILURE,
   CASH_COLLECTIONS_READ_REQUEST,
-} from '@collections/types/collections.action.types.ts'
+} from '@collections/types/collections.action.types'
 import {
   CaseCollectionBase,
   CaseCollectionResponse,
@@ -19,8 +19,8 @@ import {
   CashCollectionBase,
   CashCollectionResponse,
   CashCollectionSchema,
-} from '@collections/types/collections.data.types.ts'
-import { checkCorrectCollectionTypes, collectionDispatch } from '@collections/utils/collections.utils.ts'
+} from '@collections/types/collections.data.types'
+import { checkCorrectCollectionTypes, collectionDispatch } from '@collections/utils/collections.utils'
 import {
   ACTION_SUCCESS,
   ACTION_TYPES,
@@ -31,7 +31,7 @@ import {
   SOMETHING_WENT_WRONG,
   TYPE_IS_INCORRECT,
   TYPE_IS_MISSING,
-} from '@constants/index.ts'
+} from '@constants/index'
 
 export const collectionsAction = ({
   type,

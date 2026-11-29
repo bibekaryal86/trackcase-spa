@@ -2,7 +2,7 @@ import { SelectChangeEvent, useMediaQuery } from '@mui/material'
 import Grid from '@mui/material/Grid'
 import React from 'react'
 
-import { handleFormChange, judgesListForSelect } from '@app/components/CommonComponents.tsx'
+import { handleFormChange, judgesListForSelect } from '@app/components/CommonComponents'
 import {
   FormCommentsField,
   FormSelectField,
@@ -10,11 +10,11 @@ import {
   FormSelectStatusField,
   FormTextField,
   GridFormWrapper,
-} from '@app/components/FormFields.tsx'
-import { ClientFormData, ClientFormErrorData } from '@clients/types/clients.data.types.ts'
-import { ID_DEFAULT, USE_MEDIA_QUERY_INPUT } from '@constants/index.ts'
-import { JudgeSchema } from '@judges/types/judges.data.types.ts'
-import { ComponentStatusSchema } from '@ref_types/types/refTypes.data.types.ts'
+} from '@app/components/FormFields'
+import { ClientFormData, ClientFormErrorData } from '@clients/types/clients.data.types'
+import { ID_DEFAULT, USE_MEDIA_QUERY_INPUT } from '@constants/index'
+import { JudgeSchema } from '@judges/types/judges.data.types'
+import { ComponentStatusSchema } from '@ref_types/types/refTypes.data.types'
 
 interface ClientFormProps {
   formData: ClientFormData

@@ -1,8 +1,8 @@
 import dayjs, { Dayjs } from 'dayjs'
 
-import { ErrorDetail } from '@app/types/app.data.types.ts'
-import { SessionStorage } from '@app/utils/storage.utils.ts'
-import { DATE_FORMAT, ID_DEFAULT, IS_DARK_MODE } from '@constants/index.ts'
+import { ErrorDetail } from '@app/types/app.data.types'
+import { SessionStorage } from '@app/utils/storage.utils'
+import { DATE_FORMAT, ID_DEFAULT, IS_DARK_MODE } from '@constants/index'
 
 export const isGetDarkMode = () => (SessionStorage.getItem(IS_DARK_MODE) as string) === 'true'
 

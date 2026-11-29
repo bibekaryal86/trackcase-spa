@@ -1,7 +1,7 @@
 import { Dayjs } from 'dayjs'
 
-import { ErrorDetail } from '@app/types/app.data.types.ts'
-import { FORCE_LOGOUT, HttpMethods } from '@constants/index.ts'
+import { ErrorDetail } from '@app/types/app.data.types'
+import { FORCE_LOGOUT, HttpMethods } from '@constants/index'
 
 import { LocalStorage, SessionStorage } from './storage.utils.ts'
 

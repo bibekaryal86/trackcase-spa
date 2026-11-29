@@ -1,4 +1,4 @@
-import { SessionStorageItem } from '@app/types/app.data.types.ts'
+import { SessionStorageItem } from '@app/types/app.data.types'
 
 export const LocalStorage = {
   getItem: (key: string): unknown => {

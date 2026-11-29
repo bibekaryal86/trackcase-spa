@@ -1,7 +1,7 @@
 import React from 'react'
 
-import { RESET_ALERT, SET_ALERT } from '@app/types/app.action.types.ts'
-import { AlertAction } from '@app/types/app.data.types.ts'
+import { RESET_ALERT, SET_ALERT } from '@app/types/app.action.types'
+import { AlertAction } from '@app/types/app.data.types'
 
 export const resetAlert = () => {
   return (dispatch: React.Dispatch<Partial<AlertAction>>): void => {

@@ -17,10 +17,10 @@ import { isBoolean } from 'lodash'
 import React, { isValidElement, useMemo, useState } from 'react'
 import { CSVLink } from 'react-csv'
 
-import { getComponentNameDisplay } from '@app/components/CommonComponents.tsx'
-import { TableData, TableHeaderData, TableOrder } from '@app/types/app.data.types.ts'
-import { USE_MEDIA_QUERY_INPUT } from '@constants/index.ts'
-import { isSuperuser } from '@users/utils/users.utils.ts'
+import { getComponentNameDisplay } from '@app/components/CommonComponents'
+import { TableData, TableHeaderData, TableOrder } from '@app/types/app.data.types'
+import { USE_MEDIA_QUERY_INPUT } from '@constants/index'
+import { isSuperuser } from '@users/utils/users.utils'
 
 import Switch from './Switch.tsx'
 

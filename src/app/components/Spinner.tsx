@@ -4,7 +4,7 @@ import CircularProgress from '@mui/material/CircularProgress'
 import React from 'react'
 import { connect } from 'react-redux'
 
-import { GlobalState } from '@app/store/redux.ts'
+import { GlobalState } from '@app/store/redux'
 
 interface SpinnerProps {
   isLoading: boolean

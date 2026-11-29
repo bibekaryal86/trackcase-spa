@@ -2,17 +2,12 @@ import { SelectChangeEvent, useMediaQuery } from '@mui/material'
 import Grid from '@mui/material/Grid'
 import React from 'react'
 
-import { clientsListForSelect, handleFormChange, refTypesListForSelect } from '@app/components/CommonComponents.tsx'
-import {
-  FormCommentsField,
-  FormSelectField,
-  FormSelectStatusField,
-  GridFormWrapper,
-} from '@app/components/FormFields.tsx'
-import { CourtCaseFormData, CourtCaseFormErrorData } from '@cases/types/courtCases.data.types.ts'
-import { ClientSchema } from '@clients/types/clients.data.types.ts'
-import { USE_MEDIA_QUERY_INPUT } from '@constants/index.ts'
-import { CaseTypeSchema, ComponentStatusSchema } from '@ref_types/types/refTypes.data.types.ts'
+import { clientsListForSelect, handleFormChange, refTypesListForSelect } from '@app/components/CommonComponents'
+import { FormCommentsField, FormSelectField, FormSelectStatusField, GridFormWrapper } from '@app/components/FormFields'
+import { CourtCaseFormData, CourtCaseFormErrorData } from '@cases/types/courtCases.data.types'
+import { ClientSchema } from '@clients/types/clients.data.types'
+import { USE_MEDIA_QUERY_INPUT } from '@constants/index'
+import { CaseTypeSchema, ComponentStatusSchema } from '@ref_types/types/refTypes.data.types'
 
 interface CourtCaseFormProps {
   formData: CourtCaseFormData
