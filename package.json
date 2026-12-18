@@ -85,9 +85,9 @@
     "prettier": "^3.10.3",
     "redux-mock-store": "^1.5.5",
     "style-loader": "^4.0.0",
-    "typescript": "^6.0.3",
+    "typescript": "^7.1.2",
     "webpack": "^5.99.9",
     "webpack-cli": "^7.3.3",
-    "webpack-dev-server": "^6.4.0"
+    "webpack-dev-server": "^6.4.1"
   }
 }
